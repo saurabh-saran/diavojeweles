@@ -1,0 +1,7 @@
+.card {
+  overflow: hidden;
+  border: 1px solid rgba(33, 27, 20, 0.1);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(33, 27, 20, 0.1);
+}

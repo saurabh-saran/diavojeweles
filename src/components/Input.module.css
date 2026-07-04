@@ -1,0 +1,64 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  color: #211b14;
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.control {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #d9d1c3;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: #211b14;
+  background: #ffffff;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.control::placeholder {
+  color: #8a7d70;
+}
+
+.control:hover {
+  border-color: rgba(201, 162, 39, 0.72);
+}
+
+.control:focus {
+  border-color: #c9a227;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.18);
+}
+
+.control[aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.hint,
+.error {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.hint {
+  color: #7a6f64;
+}
+
+.error {
+  color: #b42318;
+  font-weight: 700;
+}
